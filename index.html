@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Sunshine T Academy - Networking Course Lectures 15 and 16">
+<title>Sunshine T Academy | Networking 15 & 16</title>
+<style>
+:root{--navy:#101b35;--blue:#2563eb;--cyan:#16b8d4;--gold:#f5b942;--ink:#172033;--muted:#64748b;--bg:#f3f7fc;--line:#dce5f0;--green:#0e9872}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--ink);font-family:Tahoma,Arial,sans-serif;line-height:1.9}
+.wrap{width:min(1080px,calc(100% - 30px));margin:auto}.hero{color:#fff;padding:46px 0;background:radial-gradient(circle at 15% 15%,#2858a6 0,transparent 32%),linear-gradient(125deg,#0b1429,#142b52 65%,#10475b);overflow:hidden}
+.brand{display:flex;align-items:center;gap:12px;margin-bottom:25px}.logo{width:48px;height:48px;border-radius:15px;background:linear-gradient(135deg,var(--gold),#ff8a42);display:grid;place-items:center;color:#14213b;font-weight:900;font-size:25px}.brand small{display:block;color:#c9d9f4}.tag{display:inline-block;border:1px solid #ffffff44;background:#ffffff17;border-radius:30px;padding:4px 12px;font-size:12px;color:#eaf5ff}.hero h1{font-size:clamp(28px,5vw,46px);line-height:1.3;margin:12px 0}.hero p{color:#d7e5fb;max-width:760px;margin:0}
+nav{position:sticky;top:0;z-index:4;background:#fffffff2;backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}nav .wrap{display:flex;gap:8px;overflow:auto;padding:9px 0}nav a{text-decoration:none;white-space:nowrap;padding:7px 13px;border-radius:9px;color:#334155;font-size:14px}nav a:hover{background:#eaf2ff;color:var(--blue)}
+main{padding:28px 0 55px}.panel,.lesson{background:#fff;border:1px solid var(--line);border-radius:20px;box-shadow:0 10px 30px #18365c09;margin-bottom:23px;overflow:hidden}.panel{padding:22px}.panel h2{margin:0 0 8px;color:var(--navy)}.muted{color:var(--muted)}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:13px;margin:14px 0}.tile{background:#f7faff;border:1px solid #e1eaf6;border-radius:14px;padding:15px}.tile b{display:block;color:#17418b;margin-bottom:4px}.lesson-head{padding:25px;background:linear-gradient(110deg,#eaf2ff,#f5fbff);border-bottom:1px solid var(--line)}.num{color:var(--blue);font-weight:bold;font-size:13px}.lesson-head h2{direction:ltr;text-align:right;color:var(--navy);font-size:clamp(23px,4vw,34px);margin:4px 0}.lesson-head p{margin:0;color:#53657d}.content{padding:23px}.content h3{font-size:20px;color:var(--navy);margin:25px 0 8px}.content h3:first-child{margin-top:0}.content p{margin:8px 0}.ltr{direction:ltr;unicode-bidi:embed;display:inline-block;font-family:Arial,sans-serif}
+.callout{border-right:4px solid var(--cyan);background:#effbff;padding:13px 16px;border-radius:10px;margin:15px 0}.warning{border-color:var(--gold);background:#fff9e9}.good{border-color:var(--green);background:#effbf6}
+table{width:100%;border-collapse:collapse;margin:14px 0;font-size:14px}th,td{border:1px solid var(--line);padding:10px;text-align:right;vertical-align:top}th{background:#eef4fc;color:#18345f}
+.flow{display:flex;align-items:center;justify-content:center;gap:8px;flex-wrap:wrap;margin:17px 0}.flow span{background:#10284d;color:white;padding:9px 13px;border-radius:9px;direction:ltr}.flow i{font-style:normal;color:var(--blue);font-weight:bold}
+.code{direction:ltr;text-align:left;background:#0d172b;color:#d7e7ff;padding:15px;border-radius:12px;overflow:auto;font:14px/1.8 Consolas,monospace;white-space:pre}
+.quiz{background:#f8faff;border:1px solid var(--line);padding:16px;border-radius:14px}.quiz ol{padding-right:22px}.pill{display:inline-block;background:#eaf2ff;color:#17418b;border-radius:30px;padding:3px 10px;font-size:12px;margin:3px}
+footer{background:#101b35;color:#d8e4f6;text-align:center;padding:26px 15px}footer b{color:#fff}
+@media(max-width:600px){.hero{padding:30px 0}.content{padding:16px}.lesson-head{padding:19px}table{font-size:12px}th,td{padding:7px}}
+@media print{nav{position:static}.lesson{break-inside:avoid;box-shadow:none}.hero{print-color-adjust:exact}body{background:#fff}}
+</style>
+</head>
+<body>
+<header class="hero"><div class="wrap">
+ <div class="brand"><div class="logo">S</div><div><strong>Sunshine T Academy</strong><small>بنحوّل الحلم لكود</small></div></div>
+ <span class="tag">NETWORKING TRACK · COURSE MATERIAL</span>
+ <h1>منهج الشبكات<br>المحاضرتان 15 و16</h1>
+ <p>شرح مبسط ومنظم للشبكات اللاسلكية، ثم أساسيات التحكم في الوصول وتأمين الشبكات، مع أمثلة وأنشطة وأسئلة مراجعة.</p>
+</div></header>
+<nav><div class="wrap"><a href="#overview">نظرة عامة</a><a href="#l15">المحاضرة 15 · Wireless</a><a href="#l16">المحاضرة 16 · ACL & Security</a><a href="#review">المراجعة</a></div></nav>
+<main class="wrap">
+<section class="panel" id="overview">
+<h2>مقدمة المحاضرتين</h2>
+<p>وفق الخطة التفصيلية للكورس، تتناول المحاضرة 15 موضوع Wi-Fi ونقاط الوصول والترددات والتقسيم الأساسي للشبكات اللاسلكية. وتت تناول المحاضرة 16 قواعد التحكم في مرور البيانات، ومبدأ أقل صلاحية، ومقدمة عن Firewall.</p>
+<div class="grid">
+ <div class="tile"><b>المحاضرة 15</b><span class="ltr">Wireless Networking</span><br>Wi-Fi · Access Points · Frequencies · Wireless Segmentation</div>
+ <div class="tile"><b>المحاضرة 16</b><span class="ltr">ACL & Network Security</span><br>Traffic Filtering · Least Privilege · Firewall Basics</div>
+</div>
+<div class="callout"><b>المتطلبات السابقة:</b> معرفة أساسيات IP Addressing وSubnetting وSwitching وRouting، وفهم الاتصال بين الأجهزة داخل الشبكة وخارجها.</div>
+</section>
+
+<section class="lesson" id="l15">
+<div class="lesson-head"><div class="num">LECTURE 15 · المحاضرة الخامسة عشرة</div><h2>Wireless Networking</h2><p>التعرف على الاتصال اللاسلكي وكيفية ربط الأجهزة بالشبكة دون استخدام كابل Ethernet.</p></div>
+<div class="content">
+<h3>1. أهداف المحاضرة</h3>
+<ul><li>فهم معنى الشبكات اللاسلكية واستخداماتها.</li><li>التعرف على Wi-Fi ونقاط الوصول Access Points.</li><li>تمييز نطاقات التردد اللاسلكي الشائعة.</li><li>فهم التقسيم الأساسي للشبكة اللاسلكية وربطها بالشبكة السلكية.</li></ul>
+<h3>2. ما هي Wireless Networking؟</h3>
+<p>الشبكة اللاسلكية هي شبكة تسمح للأجهزة بتبادل البيانات باستخدام موجات الراديو بدلًا من الاعتماد على كابلات الشبكة في وصلة الاتصال. أشهر مثال نستخدمه يوميًا هو Wi-Fi في المنازل والمدارس والشركات.</p>
+<div class="grid">
+ <div class="tile"><b>Wireless Client</b>جهاز يتصل بالشبكة لاسلكيًا، مثل Laptop أو Smartphone أو Tablet.</div>
+ <div class="tile"><b>Access Point (AP)</b>جهاز يوفر نقطة اتصال لاسلكية ويربط العملاء اللاسلكيين بالشبكة.</div>
+ <div class="tile"><b>SSID</b>اسم الشبكة اللاسلكية الذي يظهر للمستخدم عند البحث عن شبكات Wi-Fi.</div>
+</div>
+<h3>3. كيف يتصل الجهاز بشبكة Wi-Fi؟</h3>
+<div class="flow"><span>Wireless Client</span><i>→ Wi-Fi →</i><span>Access Point</span><i>→</i><span>LAN / Router</span><i>→</i><span>Network / Internet</span></div>
+<ol><li>يبحث الجهاز عن الشبكات اللاسلكية المتاحة.</li><li>يختار المستخدم اسم الشبكة SSID.</li><li>يتم تنفيذ إجراءات الاتصال والتحقق من بيانات الأمان المطلوبة.</li><li>بعد نجاح الاتصال، يحصل الجهاز عادةً على إعدادات IP من DHCP.</li><li>يبدأ الجهاز في التواصل مع الأجهزة والخدمات المسموح بها على الشبكة.</li></ol>
+<h3>4. ما الفرق بين Access Point وWireless Router؟</h3>
+<table><thead><tr><th>Access Point</th><th>Wireless Router</th></tr></thead><tbody>
+<tr><td>يوفر اتصال Wi-Fi ويربط الأجهزة اللاسلكية بالشبكة المحلية.</td><td>غالبًا يجمع وظائف التوجيه وتوفير Wi-Fi، وقد يتضمن DHCP وNAT وجدارًا ناريًا.</td></tr>
+<tr><td>قد يحتاج إلى Router منفصل للوصول إلى شبكات أخرى أو الإنترنت.</td><td>يستطيع توجيه حركة البيانات بين الشبكة المحلية والشبكة الخارجية حسب إعداداته.</td></tr>
+</tbody></table>
+<div class="callout">قد تكون بعض الأجهزة في الواقع جهازًا واحدًا يجمع أكثر من وظيفة؛ لذلك نفرّق بين الوظائف حتى لو كانت موجودة داخل نفس الصندوق.</div>
+<h3>5. نطاقات تردد Wi-Fi</h3>
+<p>تعمل تقنيات Wi-Fi على نطاقات تردد مختلفة. لكل نطاق خصائص تؤثر على التغطية والسرعة والازدحام، كما تختلف الإمكانيات حسب معيار Wi-Fi والجهاز والبيئة.</p>
+<table><thead><tr><th>النطاق</th><th>خصائص عامة</th><th>ملاحظات</th></tr></thead><tbody>
+<tr><td class="ltr">2.4 GHz</td><td>مدى وانتشار جيدان نسبيًا، لكنه أكثر عرضة للازدحام والتداخل في أماكن كثيرة.</td><td>تستخدمه أجهزة كثيرة، وليس Wi-Fi فقط.</td></tr>
+<tr><td class="ltr">5 GHz</td><td>يوفر عادةً قنوات أكثر وسرعات أعلى محتملة، مع مدى أقل نسبيًا من 2.4 GHz في ظروف متشابهة.</td><td>يتأثر بالعوائق والمسافة.</td></tr>
+<tr><td class="ltr">6 GHz</td><td>يوفر طيفًا إضافيًا لأجيال Wi-Fi الحديثة والأجهزة المتوافقة.</td><td>التوافر والقواعد التنظيمية والدعم تختلف حسب البلد والجهاز.</td></tr>
+</tbody></table>
+<div class="callout warning"><b>ملحوظة:</b> لا يمكن الحكم على سرعة الشبكة من التردد وحده؛ فالسرعة الفعلية تتأثر بمعيار Wi-Fi، وعدد المستخدمين، وجودة الإشارة، والعوائق، وقدرات نقطة الوصول والجهاز.</div>
+<h3>6. القنوات والتداخل</h3>
+<p>يقسم نطاق التردد إلى قنوات Channel. عندما تستخدم شبكات قريبة قنوات متداخلة أو مزدحمة، قد يقل الأداء. كما يمكن أن تؤثر الحوائط والمسافات والأجهزة الإلكترونية والازدحام اللاسلكي على جودة الاتصال.</p>
+<div class="grid">
+ <div class="tile"><b>Channel</b>جزء محدد من نطاق التردد تستخدمه الشبكة اللاسلكية.</div>
+ <div class="tile"><b>Interference</b>تداخل الإشارات الذي قد يضعف جودة الاتصال أو يقلل الأداء.</div>
+ <div class="tile"><b>Signal Strength</b>مؤشر لقوة الإشارة المستقبلة، لكنه ليس وحده مقياسًا كاملًا لجودة الاتصال.</div>
+</div>
+<h3>7. أساسيات تأمين Wi-Fi</h3>
+<ul><li>استخدام إعدادات تشفير حديثة ومدعومة مثل WPA2-AES أو WPA3 حسب توافق الأجهزة.</li><li>اختيار كلمة مرور قوية وفريدة للشبكة.</li><li>تغيير بيانات الإدارة الافتراضية لنقطة الوصول أو الراوتر.</li><li>تحديث البرنامج الثابت Firmware عند توفر تحديثات موثوقة.</li><li>إنشاء شبكة ضيوف Guest Network عند الحاجة وفصلها عن موارد الشبكة الداخلية.</li></ul>
+<div class="callout warning"><b>تنبيه أمني:</b> إخفاء اسم الشبكة SSID ليس بديلًا عن التشفير القوي وكلمة المرور الجيدة، ولا يُعد وحده وسيلة حماية كافية.</div>
+<h3>8. Wireless Segmentation — تقسيم الشبكة اللاسلكية</h3>
+<p>يمكن تخصيص شبكات لاسلكية منفصلة لفئات مختلفة من المستخدمين، مثل الموظفين والضيوف وأجهزة إنترنت الأشياء. ويساعد هذا التقسيم على تنظيم الوصول وتقليل الاتصال غير الضروري بين الأجهزة.</p>
+<table><thead><tr><th>الشبكة</th><th>الغرض</th><th>سياسة وصول نموذجية</th></tr></thead><tbody>
+<tr><td>Staff Wi-Fi</td><td>أجهزة الموظفين.</td><td>الوصول إلى موارد العمل المصرح بها.</td></tr>
+<tr><td>Guest Wi-Fi</td><td>الزوار.</td><td>الوصول إلى الإنترنت فقط مع عزل مناسب عن الشبكة الداخلية.</td></tr>
+<tr><td>IoT Wi-Fi</td><td>الأجهزة الذكية والطابعات أو الحساسات حسب التصميم.</td><td>السماح فقط بالخدمات والوجهات الضرورية.</td></tr>
+</tbody></table>
+<h3>9. نشاط تطبيقي داخل المعمل</h3>
+<ol><li>التعرف على SSID في جهاز متاح داخل المعمل.</li><li>تحديد نطاق التردد الذي يدعمه الجهاز أو نقطة الوصول من واجهة الإعدادات.</li><li>مقارنة جودة الاتصال في مكانين مختلفين داخل بيئة التدريب.</li><li>رسم مخطط بسيط يوضح الأجهزة اللاسلكية ونقطة الوصول والراوتر.</li><li>اقتراح فصل شبكة الضيوف عن شبكة المعمل مع توضيح السبب.</li></ol>
+<div class="callout good"><b>خلاصة المحاضرة:</b> Wi-Fi وسيلة اتصال لاسلكية، وAccess Point توفر نقطة اتصال للأجهزة، واختيار التردد والتقسيم وإعدادات الحماية يؤثر في أداء الشبكة وأمانها.</div>
+<h3>10. أسئلة مراجعة</h3>
+<div class="quiz"><ol><li>ما المقصود بالشبكة اللاسلكية؟</li><li>ما وظيفة Access Point؟</li><li>ما الفرق بين SSID وPassword؟</li><li>اذكر فرقين عامين بين 2.4 GHz و5 GHz.</li><li>ما المقصود بالتداخل اللاسلكي؟</li><li>لماذا ننشئ Guest Network منفصلة؟</li><li>هل إخفاء SSID وحده يؤمن الشبكة؟ وضح.</li></ol></div>
+</div></section>
+
+<section class="lesson" id="l16">
+<div class="lesson-head"><div class="num">LECTURE 16 · المحاضرة السادسة عشرة</div><h2>ACL & Network Security</h2><p>التحكم في حركة البيانات بين الشبكات والأجهزة وفق قواعد واضحة ومبدأ أقل صلاحية.</p></div>
+<div class="content">
+<h3>1. أهداف المحاضرة</h3>
+<ul><li>فهم معنى Access Control List واستخدامها في الشبكات.</li><li>التعرف على فكرة السماح Allow والمنع Deny لحركة البيانات.</li><li>فهم مبدأ Least Privilege.</li><li>التعرف على وظيفة Firewall بصورة أساسية.</li><li>قراءة مثال مبسط لسياسة وصول.</li></ul>
+<h3>2. ما المقصود بأمن الشبكات؟</h3>
+<p>أمن الشبكات هو مجموعة من السياسات والتقنيات والإجراءات التي تهدف إلى حماية الشبكة والأجهزة والبيانات، وتنظيم من يستطيع الوصول إلى الموارد والخدمات، وتقليل فرص الوصول غير المصرح به.</p>
+<div class="grid">
+<div class="tile"><b>Confidentiality</b>الحفاظ على سرية المعلومات وعدم إتاحتها لغير المصرح لهم.</div>
+<div class="tile"><b>Integrity</b>الحفاظ على صحة البيانات ومنع تعديلها دون تصريح.</div>
+<div class="tile"><b>Availability</b>الحفاظ على توفر الأنظمة والخدمات للمستخدمين المصرح لهم.</div>
+</div>
+<h3>3. ما هي ACL؟</h3>
+<p><span class="ltr">ACL (Access Control List)</span> هي قائمة من القواعد تُستخدم للتحكم في مرور حركة البيانات وفق معايير مثل عنوان IP المصدر أو الوجهة أو نوع البروتوكول أو رقم المنفذ، وذلك حسب نوع الجهاز ونظام التشغيل.</p>
+<p>بصورة مبسطة، تقرأ الشبكة الحزمة وتقارنها بالقواعد بالترتيب. عند مطابقة قاعدة، يتم تطبيق الإجراء المحدد مثل السماح أو المنع. تفاصيل التنفيذ تختلف حسب المنصة ونوع ACL.</p>
+<div class="flow"><span>Traffic</span><i>→</i><span>ACL Rules</span><i>→</i><span>Permit / Deny</span><i>→</i><span>Forward / Drop</span></div>
+<h3>4. مكونات قاعدة ACL</h3>
+<table><thead><tr><th>العنصر</th><th>المعنى</th><th>مثال وصفي</th></tr></thead><tbody>
+<tr><td>Source</td><td>مصدر حركة البيانات.</td><td>شبكة أجهزة الطلاب.</td></tr>
+<tr><td>Destination</td><td>الوجهة المطلوبة.</td><td>خادم داخلي.</td></tr>
+<tr><td>Protocol</td><td>نوع البروتوكول.</td><td>TCP أو UDP أو ICMP.</td></tr>
+<tr><td>Port</td><td>منفذ الخدمة عند استخدام بروتوكول يعتمد على المنافذ.</td><td>منفذ خدمة ويب.</td></tr>
+<tr><td>Action</td><td>الإجراء الذي تطبقه القاعدة.</td><td>Permit أو Deny.</td></tr>
+</tbody></table>
+<h3>5. أنواع ACL بصورة عامة</h3>
+<div class="grid">
+<div class="tile"><b>Standard ACL</b>في أجهزة Cisco التقليدية، تعتمد عادةً على عنوان IP المصدر لتحديد السماح أو المنع.</div>
+<div class="tile"><b>Extended ACL</b>يمكنها فحص معلومات أكثر مثل المصدر والوجهة والبروتوكول والمنافذ.</div>
+<div class="tile"><b>Named ACL</b>قائمة يتم تعريفها باسم بدلًا من الاعتماد على رقم فقط، بحسب نظام التشغيل.</div>
+</div>
+<div class="callout">هذه تسميات شائعة في سياق Cisco IOS التعليمي. قد تختلف أسماء الأنواع والتفاصيل وآلية تطبيق القواعد بين الشركات المصنعة وأنظمة التشغيل.</div>
+<h3>6. ترتيب القواعد ومبدأ المنع الضمني</h3>
+<p>في كثير من تطبيقات ACL التقليدية، تُفحص القواعد بالترتيب حتى تتحقق أول مطابقة. كما توجد في نهاية بعض القوائم قاعدة منع ضمنية <span class="ltr">Implicit Deny</span>، أي أن المرور الذي لا تطابقه قاعدة سماح قد يُمنع.</p>
+<div class="code">Example policy (conceptual)
+
+1. Permit approved traffic to the learning server
+2. Permit DNS traffic to the approved DNS resolver
+3. Deny other traffic to the protected subnet</div>
+<div class="callout warning"><b>انتبه:</b> ترتيب القواعد مهم. قاعدة واسعة في موضع غير مناسب قد تسمح بمرور لا نريده أو تمنع اتصالًا مطلوبًا. يجب مراجعة السياسة واختبارها قبل تطبيقها على شبكة حقيقية.</div>
+<h3>7. مبدأ Least Privilege</h3>
+<p><span class="ltr">Least Privilege</span> أو مبدأ أقل صلاحية يعني منح المستخدم أو الجهاز أو التطبيق أقل قدر من الصلاحيات اللازمة لأداء مهمته، وعدم منحه وصولًا أوسع من المطلوب.</p>
+<table><thead><tr><th>مثال</th><th>تطبيق المبدأ</th></tr></thead><tbody>
+<tr><td>شبكة الضيوف</td><td>السماح بالوصول إلى الإنترنت فقط، ومنع الوصول إلى ملفات وخوادم الإدارة الداخلية.</td></tr>
+<tr><td>أجهزة الطلاب</td><td>السماح بالوصول إلى خادم التدريب والخدمات المطلوبة فقط.</td></tr>
+<tr><td>أجهزة الإدارة</td><td>حصر الوصول إلى واجهات الإدارة على أجهزة أو شبكات مصرح بها.</td></tr>
+</tbody></table>
+<h3>8. ما هو Firewall؟</h3>
+<p>جدار الحماية <span class="ltr">Firewall</span> نظام أمني يراقب حركة البيانات الداخلة أو الخارجة ويطبق سياسة تسمح بمرور اتصالات أو تمنعها. قد يكون جهازًا مخصصًا أو برنامجًا يعمل على جهاز أو خادم.</p>
+<div class="grid">
+<div class="tile"><b>Network Firewall</b>يحمي حدود الشبكات أو القطاعات المختلفة، ويتحكم في المرور بينها.</div>
+<div class="tile"><b>Host-based Firewall</b>يعمل على جهاز أو خادم محدد ويتحكم في الاتصالات الخاصة به.</div>
+<div class="tile"><b>Policy</b>مجموعة القواعد التي تحدد الاتصالات المسموح بها والممنوعة.</div>
+</div>
+<h3>9. ACL وFirewall — ما الفرق؟</h3>
+<table><thead><tr><th>ACL</th><th>Firewall</th></tr></thead><tbody>
+<tr><td>قائمة قواعد للتحكم في المرور، وقد تكون جزءًا من إعدادات الراوتر أو السويتش أو أنظمة أخرى.</td><td>حل أو نظام أمني يطبق سياسات مرور وقد يقدم وظائف أوسع بحسب نوعه.</td></tr>
+<tr><td>قد تعتمد على عناوين IP والبروتوكولات والمنافذ.</td><td>قد يفحص أيضًا حالة الاتصال والتطبيقات ومحتوى المرور في الأنواع المتقدمة.</td></tr>
+<tr><td>ليست كل ACL جدار حماية مستقلًا.</td><td>قد يستخدم Firewall قوائم وقواعد وسياسات لتنظيم المرور.</td></tr>
+</tbody></table>
+<h3>10. مثال تصميم سياسة وصول لشبكة أكاديمية</h3>
+<p>لنفترض وجود شبكة بها أجهزة موظفين، وأجهزة طلاب، وشبكة ضيوف، وخادم ملفات داخلي. نبدأ بتحديد ما يحتاجه كل نوع من الأجهزة، ثم نسمح بالخدمات الضرورية فقط.</p>
+<table><thead><tr><th>المصدر</th><th>الوجهة</th><th>سياسة مقترحة</th><th>السبب</th></tr></thead><tbody>
+<tr><td>Staff</td><td>خادم الملفات</td><td>السماح للمستخدمين المصرح لهم</td><td>تنفيذ مهام العمل.</td></tr>
+<tr><td>Students</td><td>خادم التدريب</td><td>السماح بالخدمات التعليمية المطلوبة</td><td>الوصول إلى محتوى التدريب.</td></tr>
+<tr><td>Guest</td><td>الشبكة الداخلية</td><td>المنع افتراضيًا</td><td>عزل أجهزة الزوار عن الموارد الداخلية.</td></tr>
+<tr><td>Guest</td><td>الإنترنت</td><td>السماح وفق سياسة المؤسسة</td><td>توفير اتصال للزوار دون فتح الشبكة الداخلية.</td></tr>
+</tbody></table>
+<h3>11. خطوات إعداد سياسة آمنة</h3>
+<ol><li>حدد الأصول والخوادم التي تحتاج إلى الحماية.</li><li>حدد مجموعات المستخدمين والأجهزة.</li><li>اكتب الاتصالات الضرورية لكل مجموعة.</li><li>اسمح بالمرور المطلوب فقط وامنع غير الضروري.</li><li>راجع ترتيب القواعد وتأثيرها على الخدمات.</li><li>اختبر السياسة في بيئة معملية قبل تطبيقها.</li><li>وثّق القواعد وسبب وجود كل قاعدة، وراجعها دوريًا.</li></ol>
+<h3>12. نشاط عملي آمن داخل المعمل</h3>
+<p>يستخدم الطالب محاكي شبكات أو بيئة تدريب معزولة لرسم شبكة صغيرة تضم شبكتي Staff وGuest وخادمًا داخليًا. يكتب سياسة وصول وصفية، ثم يختبر سيناريوهات السماح والمنع في المحاكي وفق تعليمات المدرس.</p>
+<ul><li>هل يستطيع جهاز Guest الوصول إلى الإنترنت في التصميم؟</li><li>هل يستطيع Guest الوصول إلى خادم الملفات الداخلي؟</li><li>هل يستطيع جهاز Staff الوصول إلى الخدمة المصرح بها؟</li><li>ما أثر حذف قاعدة سماح ضرورية؟</li></ul>
+<div class="callout good"><b>خلاصة المحاضرة:</b> ACL تنظم مرور البيانات وفق قواعد، وLeast Privilege يقلل الصلاحيات إلى الحد اللازم، وFirewall يطبق سياسات أمنية للتحكم في الاتصالات.</div>
+<h3>13. أسئلة مراجعة</h3>
+<div class="quiz"><ol><li>ما المقصود بـ ACL؟</li><li>ما المعلومات التي يمكن أن تعتمد عليها قاعدة ACL؟</li><li>ما الفرق العام بين Standard وExtended ACL في Cisco IOS؟</li><li>ماذا نقصد بـ Implicit Deny؟</li><li>اشرح مبدأ Least Privilege بمثال.</li><li>ما وظيفة Firewall؟</li><li>لماذا من الأفضل عزل شبكة الضيوف عن موارد المؤسسة الداخلية؟</li></ol></div>
+</div></section>
+
+<section class="panel" id="review">
+<h2>مراجعة تربط المحاضرتين</h2>
+<p>المحاضرة 15 تشرح كيفية اتصال الأجهزة لاسلكيًا بالشبكة وتنظيم شبكات Wi-Fi. المحاضرة 16 تنتقل إلى التحكم في الاتصالات المسموح بها وحماية موارد الشبكة.</p>
+<table><thead><tr><th>المفهوم</th><th>السؤال الأساسي</th></tr></thead><tbody>
+<tr><td>SSID / Access Point</td><td>كيف يجد الجهاز الشبكة اللاسلكية ويتصل بها؟</td></tr>
+<tr><td>Wi-Fi Bands</td><td>ما نطاقات التردد المستخدمة وما خصائصها العامة؟</td></tr>
+<tr><td>Wireless Segmentation</td><td>كيف نفصل فئات الأجهزة والمستخدمين؟</td></tr>
+<tr><td>ACL</td><td>ما حركة البيانات التي نسمح بها أو نمنعها؟</td></tr>
+<tr><td>Least Privilege</td><td>ما أقل صلاحية يحتاجها كل مستخدم أو جهاز؟</td></tr>
+<tr><td>Firewall</td><td>كيف نطبق سياسة التحكم في الاتصالات؟</td></tr>
+</tbody></table>
+<h3>مصطلحات المحاضرتين</h3>
+<p><span class="pill">Wi-Fi</span><span class="pill">Access Point</span><span class="pill">SSID</span><span class="pill">2.4 GHz</span><span class="pill">5 GHz</span><span class="pill">6 GHz</span><span class="pill">Channel</span><span class="pill">Interference</span><span class="pill">Guest Network</span><span class="pill">ACL</span><span class="pill">Permit</span><span class="pill">Deny</span><span class="pill">Least Privilege</span><span class="pill">Firewall</span></p>
+<h3>مخرجات التعلم المتوقعة</h3>
+<ul><li>يشرح الطالب طريقة اتصال جهاز بشبكة Wi-Fi ودور Access Point.</li><li>يميز بصورة عامة بين نطاقات 2.4 و5 و6 GHz.</li><li>يقترح تقسيمًا لاسلكيًا مناسبًا للموظفين والطلاب والضيوف.</li><li>يشرح فكرة ACL ومعايير السماح والمنع.</li><li>يطبق مبدأ أقل صلاحية في مثال شبكة بسيط.</li><li>يوضح دور Firewall والفرق العام بينه وبين ACL.</li></ul>
+<div class="callout"><b>ملاحظة للمدرس وولي الأمر:</b> هذا الملف مادة شرح ومراجعة للمحاضرتين 15 و16 وفق وصف المنهج. الأنشطة العملية المقترحة تُنفذ في محاكي أو معمل مصرح به وتحت إشراف المدرس.</div>
+</section>
+</main>
+<footer><b>Sunshine T Academy</b><br>بنحوّل الحلم لكود<br><small>Networking Track · Lectures 15 & 16</small></footer>
+</body></html>
